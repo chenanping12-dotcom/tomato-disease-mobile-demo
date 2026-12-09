@@ -1,0 +1,17 @@
+# Android
+**/build/
+**/.gradle/
+**/.kotlin/
+**/local.properties
+
+# iOS
+**/DerivedData/
+**/xcuserdata/
+**/*.xcuserstate
+**/Pods/
+**/.swiftpm/
+**/.DS_Store
+
+# Python tools
+**/__pycache__/
+*.py[cod]

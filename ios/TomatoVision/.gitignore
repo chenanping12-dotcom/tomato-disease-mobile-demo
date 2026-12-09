@@ -1,0 +1,6 @@
+DerivedData/
+build/
+Pods/
+*.xcworkspace/
+*.xcodeproj/
+*.xcuserstate

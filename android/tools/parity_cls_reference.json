@@ -1,0 +1,103 @@
+{
+  "all_pass": true,
+  "detail": {
+    "1.webp": {
+      "ultralytics": {
+        "class_id": 6,
+        "class_name": "tomato septoria leaf spot",
+        "confidence": 0.6399
+      },
+      "onnx": {
+        "class_id": 6,
+        "class_name": "tomato septoria leaf spot",
+        "confidence": 0.6399
+      },
+      "delta": 0.0,
+      "pass": true
+    },
+    "2.jpeg": {
+      "ultralytics": {
+        "class_id": 2,
+        "class_name": "tomato late blight",
+        "confidence": 0.5068
+      },
+      "onnx": {
+        "class_id": 2,
+        "class_name": "tomato late blight",
+        "confidence": 0.5068
+      },
+      "delta": 0.0,
+      "pass": true
+    },
+    "3.jpeg": {
+      "ultralytics": {
+        "class_id": 2,
+        "class_name": "tomato late blight",
+        "confidence": 0.5966
+      },
+      "onnx": {
+        "class_id": 2,
+        "class_name": "tomato late blight",
+        "confidence": 0.5966
+      },
+      "delta": 0.0,
+      "pass": true
+    },
+    "4早疫病.jpeg": {
+      "ultralytics": {
+        "class_id": 1,
+        "class_name": "tomato early blight",
+        "confidence": 0.953
+      },
+      "onnx": {
+        "class_id": 1,
+        "class_name": "tomato early blight",
+        "confidence": 0.953
+      },
+      "delta": 0.0,
+      "pass": true
+    },
+    "5枯萎病.jpeg": {
+      "ultralytics": {
+        "class_id": 0,
+        "class_name": "tomato bacterial leaf spot",
+        "confidence": 0.4309
+      },
+      "onnx": {
+        "class_id": 0,
+        "class_name": "tomato bacterial leaf spot",
+        "confidence": 0.4309
+      },
+      "delta": 0.0,
+      "pass": true
+    },
+    "健康番茄.jpg": {
+      "ultralytics": {
+        "class_id": 3,
+        "class_name": "tomato leaf",
+        "confidence": 0.9838
+      },
+      "onnx": {
+        "class_id": 3,
+        "class_name": "tomato leaf",
+        "confidence": 0.9838
+      },
+      "delta": 0.0,
+      "pass": true
+    },
+    "demo.jpg": {
+      "ultralytics": {
+        "class_id": 6,
+        "class_name": "tomato septoria leaf spot",
+        "confidence": 0.6509
+      },
+      "onnx": {
+        "class_id": 6,
+        "class_name": "tomato septoria leaf spot",
+        "confidence": 0.6509
+      },
+      "delta": 0.0,
+      "pass": true
+    }
+  }
+}

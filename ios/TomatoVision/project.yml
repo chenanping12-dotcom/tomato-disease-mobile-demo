@@ -1,0 +1,30 @@
+name: TomatoVision
+options:
+  bundleIdPrefix: com.hqu
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  TomatoVision:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources/Models
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hqu.tomatovision.ios
+        PRODUCT_NAME: TomatoVision
+        INFOPLIST_KEY_CFBundleDisplayName: 叶诊
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: 选择番茄叶片照片进行离线病害识别。
+        INFOPLIST_KEY_NSCameraUsageDescription: 拍摄番茄叶片照片进行离线病害识别。
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/BridgingHeader.h
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES

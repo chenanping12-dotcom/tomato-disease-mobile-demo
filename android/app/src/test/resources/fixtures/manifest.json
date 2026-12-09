@@ -1,0 +1,297 @@
+{
+  "conf_thres": 0.35,
+  "imgsz": 640,
+  "cases": [
+    {
+      "tag": "case1",
+      "source_name": "1.webp",
+      "orig_w": 474,
+      "orig_h": 316,
+      "lb_w": 640,
+      "lb_h": 448,
+      "anchors": 5880,
+      "raw_len": 82320,
+      "expected": [
+        {
+          "class_id": 0,
+          "class_name_cn": "细菌性斑点病",
+          "class_name_en": "Bacterial Spot",
+          "confidence": 0.6303,
+          "bbox": [
+            46.01,
+            50.32,
+            397.47,
+            293.15
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name_cn": "叶霉病",
+          "class_name_en": "Leaf Mold",
+          "confidence": 0.429,
+          "bbox": [
+            48.88,
+            51.04,
+            404.23,
+            292.41
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "case2",
+      "source_name": "2.jpeg",
+      "orig_w": 1080,
+      "orig_h": 816,
+      "lb_w": 640,
+      "lb_h": 512,
+      "anchors": 6720,
+      "raw_len": 94080,
+      "expected": [
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.6525,
+          "bbox": [
+            355.23,
+            222.68,
+            600.23,
+            747.23
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name_cn": "叶霉病",
+          "class_name_en": "Leaf Mold",
+          "confidence": 0.4616,
+          "bbox": [
+            358.6,
+            224.92,
+            599.67,
+            749.71
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "case3",
+      "source_name": "3.jpeg",
+      "orig_w": 1080,
+      "orig_h": 799,
+      "lb_w": 640,
+      "lb_h": 480,
+      "anchors": 6300,
+      "raw_len": 88200,
+      "expected": [
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.9064,
+          "bbox": [
+            63.85,
+            194.26,
+            538.38,
+            712.35
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.8626,
+          "bbox": [
+            578.98,
+            241.72,
+            953.75,
+            662.05
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "case4",
+      "source_name": "4早疫病.jpeg",
+      "orig_w": 1080,
+      "orig_h": 732,
+      "lb_w": 640,
+      "lb_h": 448,
+      "anchors": 5880,
+      "raw_len": 82320,
+      "expected": [
+        {
+          "class_id": 1,
+          "class_name_cn": "早疫病",
+          "class_name_en": "Early Blight",
+          "confidence": 0.8942,
+          "bbox": [
+            0.74,
+            10.03,
+            804.07,
+            664.66
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "case5",
+      "source_name": "5枯萎病.jpeg",
+      "orig_w": 1080,
+      "orig_h": 817,
+      "lb_w": 640,
+      "lb_h": 512,
+      "anchors": 6720,
+      "raw_len": 94080,
+      "expected": []
+    },
+    {
+      "tag": "case6",
+      "source_name": "健康番茄.jpg",
+      "orig_w": 554,
+      "orig_h": 410,
+      "lb_w": 640,
+      "lb_h": 480,
+      "anchors": 6300,
+      "raw_len": 88200,
+      "expected": [
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9419,
+          "bbox": [
+            338.31,
+            182.01,
+            549.12,
+            331.99
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9403,
+          "bbox": [
+            204.72,
+            215.02,
+            361.04,
+            410.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.94,
+          "bbox": [
+            263.18,
+            43.5,
+            463.86,
+            185.96
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9341,
+          "bbox": [
+            94.66,
+            164.27,
+            194.86,
+            309.94
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9069,
+          "bbox": [
+            160.42,
+            17.45,
+            259.69,
+            136.89
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "case7",
+      "source_name": "demo.jpg",
+      "orig_w": 256,
+      "orig_h": 256,
+      "lb_w": 640,
+      "lb_h": 640,
+      "anchors": 8400,
+      "raw_len": 117600,
+      "expected": [
+        {
+          "class_id": 0,
+          "class_name_cn": "细菌性斑点病",
+          "class_name_en": "Bacterial Spot",
+          "confidence": 0.9472,
+          "bbox": [
+            2.8,
+            1.28,
+            245.97,
+            255.7
+          ]
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": 0,
+      "en": "Bacterial Spot",
+      "cn": "细菌性斑点病"
+    },
+    {
+      "id": 1,
+      "en": "Early Blight",
+      "cn": "早疫病"
+    },
+    {
+      "id": 2,
+      "en": "Healthy",
+      "cn": "健康"
+    },
+    {
+      "id": 3,
+      "en": "Late Blight",
+      "cn": "晚疫病"
+    },
+    {
+      "id": 4,
+      "en": "Leaf Mold",
+      "cn": "叶霉病"
+    },
+    {
+      "id": 5,
+      "en": "Leaf Miner",
+      "cn": "斑潜蝇"
+    },
+    {
+      "id": 6,
+      "en": "Mosaic Virus",
+      "cn": "花叶病毒病"
+    },
+    {
+      "id": 7,
+      "en": "Septoria",
+      "cn": "斑枯病"
+    },
+    {
+      "id": 8,
+      "en": "Spider Mites",
+      "cn": "红蜘蛛"
+    },
+    {
+      "id": 9,
+      "en": "Yellow Leaf Curl Virus",
+      "cn": "黄叶卷曲病毒病"
+    }
+  ]
+}

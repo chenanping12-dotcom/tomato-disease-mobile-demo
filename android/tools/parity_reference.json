@@ -1,0 +1,395 @@
+{
+  "conf_thres": 0.35,
+  "iou_thres": 0.45,
+  "imgsz": 640,
+  "all_pass": true,
+  "detail": {
+    "1.webp": {
+      "ultralytics": [
+        {
+          "class_id": 0,
+          "class_name_cn": "细菌性斑点病",
+          "class_name_en": "Bacterial Spot",
+          "confidence": 0.6303,
+          "bbox": [
+            46.01,
+            50.32,
+            397.47,
+            293.15
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name_cn": "叶霉病",
+          "class_name_en": "Leaf Mold",
+          "confidence": 0.429,
+          "bbox": [
+            48.88,
+            51.04,
+            404.23,
+            292.41
+          ]
+        }
+      ],
+      "onnx": [
+        {
+          "class_id": 0,
+          "class_name_cn": "细菌性斑点病",
+          "class_name_en": "Bacterial Spot",
+          "confidence": 0.6303,
+          "bbox": [
+            46.01,
+            50.32,
+            397.47,
+            293.15
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name_cn": "叶霉病",
+          "class_name_en": "Leaf Mold",
+          "confidence": 0.429,
+          "bbox": [
+            48.88,
+            51.04,
+            404.23,
+            292.41
+          ]
+        }
+      ],
+      "same_count": true,
+      "same_class": true,
+      "max_conf_diff": 0.0,
+      "max_box_diff_px": 0.0,
+      "pass": true
+    },
+    "2.jpeg": {
+      "ultralytics": [
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.6525,
+          "bbox": [
+            355.23,
+            222.68,
+            600.23,
+            747.23
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name_cn": "叶霉病",
+          "class_name_en": "Leaf Mold",
+          "confidence": 0.4616,
+          "bbox": [
+            358.6,
+            224.92,
+            599.67,
+            749.71
+          ]
+        }
+      ],
+      "onnx": [
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.6525,
+          "bbox": [
+            355.23,
+            222.68,
+            600.23,
+            747.23
+          ]
+        },
+        {
+          "class_id": 4,
+          "class_name_cn": "叶霉病",
+          "class_name_en": "Leaf Mold",
+          "confidence": 0.4616,
+          "bbox": [
+            358.6,
+            224.92,
+            599.67,
+            749.71
+          ]
+        }
+      ],
+      "same_count": true,
+      "same_class": true,
+      "max_conf_diff": 0.0,
+      "max_box_diff_px": 0.0,
+      "pass": true
+    },
+    "3.jpeg": {
+      "ultralytics": [
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.9064,
+          "bbox": [
+            63.85,
+            194.26,
+            538.38,
+            712.35
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.8626,
+          "bbox": [
+            578.98,
+            241.72,
+            953.75,
+            662.05
+          ]
+        }
+      ],
+      "onnx": [
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.9064,
+          "bbox": [
+            63.85,
+            194.26,
+            538.38,
+            712.35
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name_cn": "晚疫病",
+          "class_name_en": "Late Blight",
+          "confidence": 0.8626,
+          "bbox": [
+            578.98,
+            241.72,
+            953.75,
+            662.05
+          ]
+        }
+      ],
+      "same_count": true,
+      "same_class": true,
+      "max_conf_diff": 0.0,
+      "max_box_diff_px": 0.0,
+      "pass": true
+    },
+    "4早疫病.jpeg": {
+      "ultralytics": [
+        {
+          "class_id": 1,
+          "class_name_cn": "早疫病",
+          "class_name_en": "Early Blight",
+          "confidence": 0.8942,
+          "bbox": [
+            0.74,
+            10.03,
+            804.07,
+            664.66
+          ]
+        }
+      ],
+      "onnx": [
+        {
+          "class_id": 1,
+          "class_name_cn": "早疫病",
+          "class_name_en": "Early Blight",
+          "confidence": 0.8942,
+          "bbox": [
+            0.74,
+            10.03,
+            804.07,
+            664.66
+          ]
+        }
+      ],
+      "same_count": true,
+      "same_class": true,
+      "max_conf_diff": 0.0,
+      "max_box_diff_px": 0.0,
+      "pass": true
+    },
+    "5枯萎病.jpeg": {
+      "ultralytics": [],
+      "onnx": [],
+      "same_count": true,
+      "same_class": true,
+      "max_conf_diff": 0.0,
+      "max_box_diff_px": 0.0,
+      "pass": true
+    },
+    "健康番茄.jpg": {
+      "ultralytics": [
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9419,
+          "bbox": [
+            338.31,
+            182.01,
+            549.12,
+            331.99
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9403,
+          "bbox": [
+            204.72,
+            215.02,
+            361.04,
+            410.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.94,
+          "bbox": [
+            263.18,
+            43.5,
+            463.86,
+            185.96
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9341,
+          "bbox": [
+            94.66,
+            164.27,
+            194.86,
+            309.94
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9069,
+          "bbox": [
+            160.42,
+            17.45,
+            259.69,
+            136.89
+          ]
+        }
+      ],
+      "onnx": [
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9419,
+          "bbox": [
+            338.31,
+            182.01,
+            549.12,
+            331.99
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9403,
+          "bbox": [
+            204.72,
+            215.02,
+            361.04,
+            410.0
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.94,
+          "bbox": [
+            263.18,
+            43.5,
+            463.86,
+            185.96
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9341,
+          "bbox": [
+            94.66,
+            164.27,
+            194.86,
+            309.94
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name_cn": "健康",
+          "class_name_en": "Healthy",
+          "confidence": 0.9069,
+          "bbox": [
+            160.42,
+            17.45,
+            259.69,
+            136.89
+          ]
+        }
+      ],
+      "same_count": true,
+      "same_class": true,
+      "max_conf_diff": 0.0,
+      "max_box_diff_px": 0.0,
+      "pass": true
+    },
+    "demo.jpg": {
+      "ultralytics": [
+        {
+          "class_id": 0,
+          "class_name_cn": "细菌性斑点病",
+          "class_name_en": "Bacterial Spot",
+          "confidence": 0.9472,
+          "bbox": [
+            2.8,
+            1.28,
+            245.97,
+            255.7
+          ]
+        }
+      ],
+      "onnx": [
+        {
+          "class_id": 0,
+          "class_name_cn": "细菌性斑点病",
+          "class_name_en": "Bacterial Spot",
+          "confidence": 0.9472,
+          "bbox": [
+            2.8,
+            1.28,
+            245.97,
+            255.7
+          ]
+        }
+      ],
+      "same_count": true,
+      "same_class": true,
+      "max_conf_diff": 0.0,
+      "max_box_diff_px": 0.0,
+      "pass": true
+    }
+  }
+}

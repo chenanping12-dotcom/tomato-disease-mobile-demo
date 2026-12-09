@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">叶诊</string>
+    <string name="app_subtitle">番茄病害智能识别</string>
+
+    <string name="tab_home">首页</string>
+    <string name="tab_recognize">识别</string>
+    <string name="tab_history">历史</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="home_hero_title">智能植物识别与生长状态分析</string>
+    <string name="home_hero_sub">基于计算机视觉与深度学习的番茄智能检测</string>
+    <string name="home_start">开始识别</string>
+    <string name="home_recent">最近识别</string>
+    <string name="home_recent_empty">还没有识别记录，点击上方按钮开始</string>
+    <string name="home_recent_more">查看全部</string>
+    <string name="home_feature_title">功能</string>
+
+    <string name="feat_disease">病害识别</string>
+    <string name="feat_disease_desc">YOLO 十分类，可用</string>
+    <string name="feat_ripeness">果实成熟度</string>
+    <string name="feat_ripeness_desc">方案设计阶段，暂未实现</string>
+    <string name="feat_stem">茎粗测量</string>
+    <string name="feat_stem_desc">方案设计阶段，暂未实现</string>
+    <string name="status_planned">规划中</string>
+    <string name="status_ready">可用</string>
+
+    <string name="model_status_title">模型状态</string>
+    <string name="model_ready">模型已就绪（端侧离线）</string>
+    <string name="model_loading">模型加载中…</string>
+    <string name="model_error">模型加载失败，请重启应用</string>
+    <string name="model_init">正在初始化…</string>
+
+    <string name="offline_title">离线运行</string>
+    <string name="offline_notice">本应用完全离线运行：所有识别均在手机本地完成，不联网、不上传、不依赖任何服务器。</string>
+
+    <string name="privacy_title">隐私与数据</string>
+    <string name="privacy_body">照片仅在本地推理，不会上传任何服务器；识别历史保存在本机私有目录，可随时清空。</string>
+
+    <string name="settings_features">功能实现情况</string>
+
+    <string name="mode_detect">病害检测</string>
+    <string name="mode_classify">整叶分类</string>
+    <string name="mode_maturity">果实成熟度</string>
+    <string name="mode_stem">茎粗测量</string>
+
+    <string name="result_mode_local">端侧模型</string>
+    <string name="result_confidence">置信度</string>
+    <string name="result_count">检出数量</string>
+    <string name="result_severity">严重度</string>
+    <string name="result_cost">推理耗时</string>
+    <string name="result_advice">防治建议</string>
+    <string name="result_list">全部检出</string>
+    <string name="result_none">未检出病斑</string>
+    <string name="result_no_box">整图分类结果，无检测框</string>
+
+    <string name="rec_title">病害识别</string>
+    <string name="rec_pick_hint">选择一张番茄叶片照片</string>
+    <string name="rec_pick_sub">支持 JPG / PNG / WEBP，单张不超过 12 MB</string>
+    <string name="rec_album">相册</string>
+    <string name="rec_camera">拍照</string>
+    <string name="rec_repick">重新选择</string>
+    <string name="rec_remove">移除</string>
+    <string name="rec_analyze">开始识别</string>
+    <string name="rec_analyzing">识别中…</string>
+    <string name="rec_retry">重试</string>
+    <string name="rec_empty_result">识别结果会显示在这里</string>
+
+    <string name="history_title">历史记录</string>
+    <string name="history_empty">暂无历史记录</string>
+    <string name="history_clear">清空历史</string>
+    <string name="history_cleared">历史已清空</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_about">关于项目</string>
+    <string name="settings_about_body">华侨大学计算机科学与技术学院本科生实训项目。App 将网页版 YOLO 病害检测模型（best.pt）转换为 ONNX 并内置到安装包，实现完全离线、纯端侧的病害识别，不依赖任何后端或网络。</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_cache">清理缓存</string>
+    <string name="settings_cache_done">缓存已清理</string>
+
+    <string name="err_unknown">识别失败，请稍后重试</string>
+    <string name="err_image">无法读取该图片，请更换一张</string>
+</resources>
